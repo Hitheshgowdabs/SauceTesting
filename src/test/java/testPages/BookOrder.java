@@ -27,7 +27,7 @@ public class BookOrder {
 		void setUp() {
 
 			ChromeOptions options = new ChromeOptions();
-			options.addArguments("--guest");
+			options.addArguments("--headless=new");
 
 			driver = new ChromeDriver(options);
 			driver.manage().window().maximize();

@@ -2,32 +2,32 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-25T09:14:35 IST" name="Default suite" finished-at="2026-03-25T09:14:50 IST" duration-ms="14865">
+  <suite started-at="2026-04-02T21:19:09 IST" name="Default suite" finished-at="2026-04-02T21:19:25 IST" duration-ms="16362">
     <groups>
     </groups>
-    <test started-at="2026-03-25T09:14:35 IST" name="Default test" finished-at="2026-03-25T09:14:50 IST" duration-ms="14865">
+    <test started-at="2026-04-02T21:19:09 IST" name="Default test" finished-at="2026-04-02T21:19:25 IST" duration-ms="16362">
       <class name="testPages.BookOrder">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:testPages.BookOrder@78691363]" started-at="2026-03-25T09:14:35 IST" name="setUp" finished-at="2026-03-25T09:14:43 IST" duration-ms="7393" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testPages.BookOrder@3e694b3f]" started-at="2026-04-02T21:19:09 IST" name="setUp" finished-at="2026-04-02T21:19:17 IST" duration-ms="8067" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="completeOrder()[pri:0, instance:testPages.BookOrder@78691363]" started-at="2026-03-25T09:14:43 IST" name="completeOrder" finished-at="2026-03-25T09:14:45 IST" duration-ms="1939" status="PASS">
+        <test-method signature="completeOrder()[pri:0, instance:testPages.BookOrder@3e694b3f]" started-at="2026-04-02T21:19:17 IST" name="completeOrder" finished-at="2026-04-02T21:19:19 IST" duration-ms="1824" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- completeOrder -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testPages.BookOrder@78691363]" started-at="2026-03-25T09:14:45 IST" name="tearDown" finished-at="2026-03-25T09:14:45 IST" duration-ms="353" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testPages.BookOrder@3e694b3f]" started-at="2026-04-02T21:19:19 IST" name="tearDown" finished-at="2026-04-02T21:19:20 IST" duration-ms="446" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:testPages.BookOrder@78691363]" started-at="2026-03-25T09:14:45 IST" name="setUp" finished-at="2026-03-25T09:14:48 IST" duration-ms="2841" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testPages.BookOrder@3e694b3f]" started-at="2026-04-02T21:19:20 IST" name="setUp" finished-at="2026-04-02T21:19:23 IST" duration-ms="3492" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="completeOrder1()[pri:0, instance:testPages.BookOrder@78691363]" started-at="2026-03-25T09:14:48 IST" name="completeOrder1" finished-at="2026-03-25T09:14:50 IST" duration-ms="1930" status="PASS">
+        <test-method signature="completeOrder1()[pri:0, instance:testPages.BookOrder@3e694b3f]" started-at="2026-04-02T21:19:23 IST" name="completeOrder1" finished-at="2026-04-02T21:19:25 IST" duration-ms="2025" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- completeOrder1 -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testPages.BookOrder@78691363]" started-at="2026-03-25T09:14:50 IST" name="tearDown" finished-at="2026-03-25T09:14:50 IST" duration-ms="332" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testPages.BookOrder@3e694b3f]" started-at="2026-04-02T21:19:25 IST" name="tearDown" finished-at="2026-04-02T21:19:25 IST" duration-ms="403" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
